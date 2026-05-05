@@ -18,6 +18,15 @@ AI/ML Systems · High-Performance Backend · Cloud Infrastructure
 
 I design and operate ML inference systems, autonomous agents, and backend services in a regulated fintech environment. My day-to-day involves solving hard problems at the intersection of model performance, system reliability, and regulatory compliance — making sure models serve correctly at scale under strict latency and uptime contracts.
 
+## Production Systems
+
+| System | Stack | Scale |
+|--------|-------|-------|
+| **Voice-Based Loan Assistant** | LangGraph · MCP · OpenAI | 92% autonomous task completion, 18% drop-off reduction |
+| **NLP Transaction Parser** | PyTorch · CRF · Triton · ONNX | 98.3 F1 across 45 entity classes, 300K+ daily inferences |
+| **Bank Statement Extraction** | C++ · gRPC · Multithreaded | 100K+ daily requests, 400ms p95 latency |
+| **Loan Onboarding Backend** | REST · AWS · CloudWatch | 50K+ daily users, 99.5% uptime, p95 < 2s |
+
 ## Problems I Solve Daily
 
 **Keeping autonomous agents deterministic in production** — LLM-based systems are inherently non-deterministic. I architect state machines (LangGraph) with explicit transition logic, tool-level validation, and policy guardrails so that a voice-based loan assistant can operate autonomously in a regulated financial system without unpredictable behavior. The system handles 50K+ daily onboarding sessions with compliance guarantees.
