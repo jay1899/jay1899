@@ -2,7 +2,9 @@
 
 # Jay Saini
 
-**SDE @ ScoreMe** · AI/ML Systems · High-Performance Backend · Cloud Infrastructure
+**Software Development Engineer @ ScoreMe Solutions**
+
+AI/ML Systems · High-Performance Backend · Cloud Infrastructure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaysaini0/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@jaysaini)
@@ -12,18 +14,23 @@
 
 ---
 
-I build production ML systems and backend infrastructure in fintech — autonomous agents, NLP pipelines, and high-throughput services handling **50K+ users daily** with strict latency SLAs.
+## About
 
-## ⚙️ Systems I've Built in Production
+I design and operate ML inference systems, autonomous agents, and backend services in a regulated fintech environment. My day-to-day involves solving hard problems at the intersection of model performance, system reliability, and regulatory compliance — making sure models serve correctly at scale under strict latency and uptime contracts.
 
-| System | Stack | Scale |
-|--------|-------|-------|
-| **Voice-Based Loan Assistant** | LangGraph · MCP · OpenAI | 92% autonomous task completion, 18% drop-off reduction |
-| **NLP Transaction Parser** | PyTorch · CRF · Triton · ONNX | 98.3 F1 across 45 entity classes, 300K+ daily inferences |
-| **Bank Statement Extraction** | C++ · gRPC · Multithreaded | 100K+ daily requests, 400ms p95 latency |
-| **Loan Onboarding Backend** | REST · AWS · CloudWatch | 50K+ daily users, 99.5% uptime, p95 < 2s |
+## Problems I Solve Daily
 
-## 🛠 Tech Stack
+**Keeping autonomous agents deterministic in production** — LLM-based systems are inherently non-deterministic. I architect state machines (LangGraph) with explicit transition logic, tool-level validation, and policy guardrails so that a voice-based loan assistant can operate autonomously in a regulated financial system without unpredictable behavior. The system handles 50K+ daily onboarding sessions with compliance guarantees.
+
+**Serving ML at low latency under traffic spikes** — A sequence-labeling model (Transformer + CRF, 45 entity classes) needs to parse 300K+ financial transactions daily with sub-1s response time. I manage the full lifecycle: ONNX export, bf16 mixed-precision quantization, deployment on NVIDIA Triton, and inference-aware batching — all while maintaining 98.3 macro-F1 in production.
+
+**Squeezing performance out of document processing** — Bank statement parsing is CPU-bound, schema-heavy, and latency-sensitive. I built this as a C++ gRPC microservice with multi-threaded parsing pipelines and strict validation contracts. It handles 100K+ daily requests at 400ms p95 — a problem where Python simply cannot meet the SLA.
+
+**Reducing annotation cost without sacrificing data quality** — Training NLP models at scale requires labeled data, but manual annotation is expensive and slow. I built retrieval-assisted verification (ColBERT + FAISS) with LLM-based validation to cut annotation effort by 50% while maintaining dataset quality under continuous model iteration.
+
+**Observability under operational load** — When a service serving 50K+ users has a latency regression at 2am, you need answers fast. I implemented CloudWatch-based SLIs (p95 latency, error rate breakdowns) and automated alerting that cut incident time-to-resolution by 60%.
+
+## Tech Stack
 
 <div align="center">
 
@@ -43,22 +50,19 @@ I build production ML systems and backend infrastructure in fintech — autonomo
 </div>
 
 **AI/ML** — LLMs · LangGraph · RAG · Transformers · ONNX · TensorRT · SageMaker · Vertex AI  
-**Infra** — AWS Lambda · Bedrock · SQS · CloudWatch · Cloud Run · BigQuery  
-**Backend** — gRPC · Async Python · MCP · RabbitMQ · Distributed Tracing · MLOps
+**Infrastructure** — AWS Lambda · Bedrock · SQS · CloudWatch · Cloud Run · BigQuery  
+**Backend** — gRPC · Async Python · MCP · RabbitMQ · Distributed Tracing · MLOps/LLMOps
 
-## 🏗 Featured Projects
+## Featured Work
 
-### 🏆 AI-Powered Governance Platform — *Google GenAI Hackathon (2nd Runner-Up)*
-> Ticket intelligence system combining BigQuery analytics + FAISS RAG for faster triage, with Vertex AI time-series SLA breach prediction and production-grade escalation (IAM RBAC, VPC isolation, Pub/Sub triggers). **Competed against 100+ teams.**
+**AI-Powered Governance Platform** — *Google GenAI Hackathon, 2nd Runner-Up (100+ teams)*  
+Ticket intelligence system combining BigQuery analytics with FAISS-based RAG for contextual triage, Vertex AI time-series SLA breach prediction, and production-grade escalation workflows (IAM RBAC, VPC isolation, Pub/Sub triggers).
 
-### 🔍 TruthLens — *Multimodal Misinformation Detection*
-> AI-powered system for detecting misinformation across text, images, and claims using LLMs, reverse image search, and multi-source fact verification.
+## Writing
 
-## 📝 Writing
+[**From Seconds to Speed: A Developer's Guide to Cutting LLM Latency by 40%**](https://medium.com/@jaysaini) — Inference optimization techniques applied in production serving pipelines.
 
-- [**From Seconds to Speed: A Developer's Guide to Cutting LLM Latency by 40%**](https://medium.com/@jaysaini) — Deep dive into inference optimization techniques I applied in production
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -67,11 +71,11 @@ I build production ML systems and backend infrastructure in fintech — autonomo
 
 </div>
 
-## 🎓 Background
+## Education
 
-- **M.Tech IT** — Netaji Subhas University of Technology, Delhi (2024)
-- **B.Tech CSE** — Rajasthan Technical University (2021)
-- **Certs** — Google Cloud Big Data & ML Fundamentals · Deep Learning A-Z
+- **M.Tech, Information Technology** — Netaji Subhas University of Technology, Delhi (2024)
+- **B.Tech, Computer Science** — Rajasthan Technical University (2021)
+- **Certifications** — Google Cloud Big Data & ML Fundamentals · Deep Learning A-Z
 
 ---
 
